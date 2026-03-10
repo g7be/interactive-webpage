@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgb(189, 140, 98);
+    padding: 15px;
+    border-bottom: 1px solid;
+}
+
+.header-left{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+.logo {
+    width: 40px;
+    height: 40px;
+    display: flex;
+}
+
+nav a {
+    text-decoration: none;
+    padding: 8px 15px;
+    margin-left: 5px;
+    color:black;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding:30px;
+    margin:auto;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+form{
+display:flex;
+flex-direction:column;
+justify-content: center;
+max-width:400px;
+margin: auto;
+}
+
+form input, form textarea{
+margin-bottom:15px;
+padding:8px;
+}
+
+button{
+width:120px;
+padding:8px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+}
+
+.insta {
+    text-decoration: none;
+    color: rgb(218, 102, 206);
+}
+
+.insta:hover {
+    text-decoration: underline;
+}
+
+button {
+width:120px;
+padding:8px;
+align-self:center;
+margin-top: 10px;
+}
